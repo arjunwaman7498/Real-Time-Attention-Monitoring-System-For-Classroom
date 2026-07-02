@@ -1,0 +1,97 @@
+student_id,time,status,attention
+1,18:17:25,Attentive,1
+1,18:17:26,Attentive,1
+1,18:17:27,Attentive,1
+1,18:17:28,Attentive,1
+1,18:17:29,Attentive,1
+1,18:17:30,Not Attentive,0
+1,18:17:32,Attentive,1
+1,18:17:33,Attentive,1
+1,18:17:34,Attentive,1
+1,18:17:35,Attentive,1
+1,18:17:36,Attentive,1
+1,18:17:37,Attentive,1
+1,18:17:38,Not Attentive,0
+1,18:17:39,Attentive,1
+1,18:17:40,Not Attentive,0
+1,18:17:42,Not Attentive,0
+2,18:17:44,Not Attentive,0
+1,18:17:45,Not Attentive,0
+1,18:17:47,Not Attentive,0
+1,18:17:48,Not Attentive,0
+1,18:17:49,Not Attentive,0
+1,18:17:50,Not Attentive,0
+1,18:17:51,Not Attentive,0
+1,18:17:52,Not Attentive,0
+1,18:17:54,Not Attentive,0
+1,18:17:55,Not Attentive,0
+1,18:17:56,Not Attentive,0
+1,18:17:57,Not Attentive,0
+1,18:17:59,Not Attentive,0
+1,18:18:00,Not Attentive,0
+1,18:18:01,Not Attentive,0
+1,18:18:02,Not Attentive,0
+3,18:18:03,Not Attentive,0
+3,18:18:05,Attentive,1
+3,18:18:06,Attentive,1
+3,18:18:07,Attentive,1
+3,18:18:08,Attentive,1
+3,18:18:09,Attentive,1
+3,18:18:10,Attentive,1
+3,18:18:11,Attentive,1
+3,18:18:13,Attentive,1
+3,18:18:14,Attentive,1
+3,18:18:15,Attentive,1
+3,18:18:16,Attentive,1
+3,18:18:17,Attentive,1
+3,18:18:18,Attentive,1
+3,18:18:19,Attentive,1
+3,18:18:21,Attentive,1
+3,18:18:22,Not Attentive,0
+3,18:18:23,Attentive,1
+3,18:18:24,Attentive,1
+3,18:18:25,Attentive,1
+3,18:18:27,Attentive,1
+3,18:18:28,Attentive,1
+3,18:18:29,Attentive,1
+3,18:18:30,Attentive,1
+3,18:18:31,Attentive,1
+3,18:18:32,Attentive,1
+3,18:18:33,Attentive,1
+3,18:18:35,Attentive,1
+3,18:18:36,Attentive,1
+9,18:20:14,Attentive,1
+9,18:20:15,Attentive,1
+9,18:20:17,Attentive,1
+9,18:20:18,Attentive,1
+9,18:20:19,Attentive,1
+9,18:20:20,Attentive,1
+9,18:20:21,Attentive,1
+9,18:20:22,Attentive,1
+9,18:20:24,Attentive,1
+9,18:20:25,Attentive,1
+9,18:20:26,Attentive,1
+9,18:20:27,Attentive,1
+9,18:20:28,Attentive,1
+9,18:20:29,Attentive,1
+9,18:20:31,Attentive,1
+9,18:20:32,Not Attentive,0
+9,18:20:33,Attentive,1
+9,18:20:34,Attentive,1
+9,18:20:35,Attentive,1
+9,18:20:36,Attentive,1
+9,18:20:37,Attentive,1
+9,18:20:39,Attentive,1
+9,18:20:40,Attentive,1
+9,18:20:41,Attentive,1
+9,18:20:42,Attentive,1
+9,18:20:43,Attentive,1
+9,18:20:44,Attentive,1
+9,18:20:45,Attentive,1
+9,18:20:46,Attentive,1
+9,18:20:47,Attentive,1
+9,18:20:49,Attentive,1
+9,18:20:50,Not Attentive,0
+9,18:20:51,Not Attentive,0
+9,18:20:52,Not Attentive,0
+9,18:20:53,Not Attentive,0
